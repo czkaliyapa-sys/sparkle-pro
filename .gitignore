@@ -1,0 +1,18 @@
+# Next.js
+.next/
+out/
+node_modules/
+
+# Env
+.env
+.env.local
+.env*.local
+
+# Logs
+logs/
+*.log
+
+# PHP / XAMPP leftovers (not deployed to Vercel)
+vendor/
+
+.vercel

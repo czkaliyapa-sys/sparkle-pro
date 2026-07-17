@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Disallow: /includes/
+Disallow: /vendor/
+Disallow: /stripe_checkout.php
+Disallow: /stripe_success.php
+Disallow: /stripe_cancel.php
+Disallow: /bookingapi.php
+Disallow: /admin.php
+
+Sitemap: https://sparkle-pro.co.uk/sitemap.xml
